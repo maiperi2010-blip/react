@@ -1,0 +1,77 @@
+#search-page {
+  background-color: #0c1d33;
+  min-height: 100vh;
+  padding: 40px 0;
+  color: #ffffff;
+}
+
+.search-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  border-left: 4px solid #01b4e4;
+  padding-left: 15px;
+  font-family: sans-serif;
+}
+
+.search-status {
+  text-align: center;
+  font-size: 18px;
+  color: #a4b0be;
+  padding: 40px;
+}
+
+/* Сетка карточек на выбор */
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.search-card {
+  background: #0d253f;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(1, 180, 228, 0.4);
+}
+
+.search-card-img {
+  width: 100%;
+  height: 300px;
+}
+
+.search-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.search-card-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: sans-serif;
+}
+
+.search-card-info h4 {
+  font-size: 16px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.search-card-info p {
+  font-size: 13px;
+  margin: 0;
+  color: #90cea1;
+}

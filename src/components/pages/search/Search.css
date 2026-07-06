@@ -1,0 +1,113 @@
+/* Контейнер всей страницы */
+#srch-page {
+  background-color: #0c1d33; /* Тёмно-синий фон */
+  min-height: 100vh;
+  padding: 40px 0;
+  color: #ffffff;
+  display: block; /* Гарантирует правильное отображение блоков */
+}
+
+/* Изолированный центровщик контента */
+.srch-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Заголовок с бирюзовой полоской */
+.srch-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  padding-left: 15px;
+  border-left: 4px solid #01b4e4;
+  font-family: sans-serif;
+  color: #ffffff;
+  text-align: left;
+}
+
+/* Статус загрузки или текст "Ничего не найдено" */
+.srch-status {
+  text-align: center;
+  font-size: 18px;
+  color: #a4b0be;
+  padding: 60px 0;
+  font-family: sans-serif;
+  width: 100%;
+}
+
+/* Сетка карточек (Grid) */
+.srch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px 20px;
+  width: 100%;
+}
+
+/* Карточка фильма */
+.srch-card {
+  background: #0d253f;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+/* Анимация при наведении */
+.srch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(1, 180, 228, 0.4);
+}
+
+/* Контейнер картинки */
+.srch-card-img {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background-color: #07162c;
+}
+
+.srch-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Блок текста */
+.srch-card-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+  font-family: sans-serif;
+}
+
+/* Название фильма */
+.srch-card-info h4 {
+  font-size: 16px;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  
+  /* Обрезка длинного названия на 2-й строке */
+  display: -webkit-box;
+  /* -webkit-line-clamp: 2; */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Дата выхода */
+.srch-card-info p {
+  font-size: 13px;
+  margin: 0;
+  color: #90cea1;
+}

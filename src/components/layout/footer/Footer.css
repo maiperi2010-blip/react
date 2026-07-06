@@ -1,0 +1,103 @@
+/* Основной контейнер футера с градиентом как на скриншоте */
+#footer {
+  background: linear-gradient(to bottom, #0d253f, #0c1d33);
+  padding: 60px 0;
+  color: #ffffff;
+  font-family: sans-serif;
+  margin-top: auto; /* Чтобы футер всегда прижимался к низу */
+  flex-shrink: 0;
+}
+
+/* Флекс-контейнер для всего содержимого */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* Блок с логотипом */
+.footer-logo-block {
+  flex-shrink: 0;
+}
+
+/* Кастомный логотип THE MOVIE DB в стиле оригинального */
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 0.9;
+}
+
+.footer-logo .the {
+  color: #01b4e4;
+}
+
+.footer-logo .movie {
+  color: #ffffff;
+}
+
+.footer-logo .db {
+  color: #90cea1;
+}
+
+/* Декоративные плашки в логотипе */
+.logo-dots {
+  display: flex;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.dot-cyan {
+  width: 35px;
+  height: 12px;
+  background-color: #01b4e4;
+  border-radius: 6px;
+}
+
+.dot-cyan-long {
+  width: 60px;
+  height: 12px;
+  background-color: #90cea1;
+  border-radius: 6px;
+}
+
+/* Блок со всеми колонками ссылок */
+.footer-links-block {
+  display: flex;
+  justify-content: space-between;
+  flex-grow: 1;
+  max-width: 800px;
+}
+
+/* Стилизация отдельной колонки */
+.footer-column h3 {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Ссылки внутри колонок */
+.footer-column ul li a {
+  color: #e2e2e2;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-column ul li a:hover {
+  color: #01b4e4; /* Подсветка бирюзовым цветом при наведении */
+}
